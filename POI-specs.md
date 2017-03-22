@@ -89,7 +89,7 @@ NavCog POI is defined as an extension of SPN facility. The following table shows
 |Example 1|proceed 7 meters... and make a left turn **"at the`<poi.name>`"** <br>|
 |Example 2|Turn left **"at the`<poi.name>`"** <br>|
 |Sample|if the landmark can be used from specific direction ![image](images/nav_corner_end.png)|
-|Sample|if the landmakr can be used from any direction ![image](images/nav_corner_warning_block.png)|
+|Sample|if the landmark can be used from any direction ![image](images/nav_corner_warning_block.png)|
 | Logic |`inAngleAtTarget && `<br>`inAngleLast &&`<br>` dLocToTarget < C.POI_TARGET_DISTANCE_THRESHOLD`|
 
 #### `sub_category: _nav_corner_warning_block_ `
