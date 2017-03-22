@@ -31,7 +31,7 @@ SPN describe pedestrian network by **nodes**, **links**, and **facilities**
 
 * tactile paving
 * auditory guidance device
-* Brail for elevator buttons
+* Braille for elevator buttons
 
 #### for others
 
