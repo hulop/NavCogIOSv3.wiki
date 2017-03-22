@@ -204,6 +204,8 @@ NavCog POI is defined as an extension of SPN facility. The following table shows
   * with `<name> = "Tactile paving will be available"`
   * at the end of the previous link
   * it will be provided between "Link Target Approaching" and "Link Target Approached"
+* the begining of slope is described as thie type
+  * with `<name> = "There is a ramp"`
 * entrance on a link is described as this type
   * with `<name> = <entrance.facility.name> + <entrance.name> `
 
