@@ -11,7 +11,7 @@ SPN describe pedestrian network by **nodes**, **links**, and **facilities**
  * **facilitiy** is coupled with a node by a relation called **entrance** and describes information of destinations of navigation like shops, restaurants, restrooms, and so on.
   * `name`: name of the facility
   * `long_description`: description of the facility. NavCog will read it when the user has arrived the the facility as a destination.
- * **endtrance** has a **node** and a **facility** to mark the node is the entrance of the facility.
+ * **endtrance (doorway)** has a **node** and a **facility** to mark the node is the entrance of the facility.
   * `name`: name of the entrance
  
 ### Accessibility information in SPN link
