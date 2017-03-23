@@ -58,6 +58,7 @@
     src: "path from the route",
     size: <number> // size of the file in bytes
   }
-  ]
+  ],
+  finger_printing_server_host: "<host name>"
 }
 ```
