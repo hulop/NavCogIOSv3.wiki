@@ -11,15 +11,18 @@
  * url tbd
  * configure server config
 
-2. add a floor map
-3. add a reference point for a map (automatically generated with NavCogFP
+2. add a floor map 
+ * [<finger print server>/LocationService/floorplans.html]
+3. add a reference point for a map 
+ * [<finger print server>/LocationService/sampling.html]
+ * automatically generated with NavCogFP app
 4. do fingerprint
 5. plot beacon location 
 6. export data
  * fingerprint data in csv
  * reference point data in csv
  * beacon location data in csv
- * (if there are multiple floor map that has different anchor, all data should be converted in a one local coordinate)
+ * (if there are multiple floor map that has different anchor position, all data should be converted in a one local coordinate)
 7. compose 2d map data
 8. optimize model parameter (create serialized model)
 
