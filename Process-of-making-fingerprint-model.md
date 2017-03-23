@@ -27,3 +27,4 @@
 8. optimize model parameter (create serialized model)  
  ** use [command line tool for blelocpp](https://github.com/hulop/blelocpp/tree/master/tools/BasicLocalizer)
  ** or use [NavCogIOSv3](https://github.com/hulop/NavCogIOSv3/)
+9. upload the file to the map server
