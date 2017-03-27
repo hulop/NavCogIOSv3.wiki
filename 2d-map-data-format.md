@@ -52,7 +52,7 @@ image in png format
 |255,255,255 = white|movable area|
 |0,0,0 = black|unmovable area, wall, no floor, ...|
 |0,0,255 = blue|stairs|
-|0,255,255 = yellow|elevator|
+|255,255,0 = yellow|elevator|
 |0,255,0 = lime|escalator|
 |0,128,0 = green|end of escalator|
 
