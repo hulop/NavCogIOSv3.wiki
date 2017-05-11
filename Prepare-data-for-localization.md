@@ -14,7 +14,7 @@
 * open `http://<location-service-host>/LocationService/floorplans.html`
 * add a floorplan
 
-  |Item|Type|Description|
+|Item|Type|Description|
 |---|---|---|
 |Name|string|any text|
 |Comment|string|any text|
@@ -68,7 +68,7 @@ If you want to get more accurate localization, please consider to provide images
 ## 6. Training the model file
 * train model parameter by BasicLocalizer, [a command line tool of blelocpp](https://github.com/hulop/blelocpp/tree/master/tools/BasicLocalizer)
 
- ```
+```
 $ BasicLocalizer -m model.json --train
 ```
 
@@ -76,7 +76,7 @@ $ BasicLocalizer -m model.json --train
 * this step is required for localization
 * please check the values of **stdev** in the output of the tool. Those are usually in between about 2 to 4.
 
-  ```
+```
 start setModel
 parse JSON: 4ms
 loading
