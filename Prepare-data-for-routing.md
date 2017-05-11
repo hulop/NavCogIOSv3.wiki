@@ -13,7 +13,7 @@
 * click **Export for MapServer** to download a json file and rename as **"floormaps.json"**
 * upload the following files with zip (see [here](MapService-help#upload-files))
 
-  ```
+```
 map/floormaps.json
 ```
 
