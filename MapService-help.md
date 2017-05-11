@@ -9,7 +9,7 @@
 * make a direcotry and place files you want to upload
 * zip the directory content like
 
-  ```
+```
 $ cd <dir>
 $ zip -r ../upload.zip . -x ".*" "*/.*" 
 ```
