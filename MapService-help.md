@@ -25,8 +25,8 @@ $ zip -r ../upload.zip . -x ".*" "*/.*"
 /config/server_config_custom_name.json [custom server config name]
 ```
 
-* See [server list spec](Server-List---Server-Config.md#server_list) to specify custom server config name.
-* Other files like the followings can be located any path you want, which can be specifiged in [server config](Server-List---Server-Config.md#server_config)
+* See [server list spec](Server-List---Server-Config#server_list) to specify custom server config name.
+* Other files like the followings can be located any path you want, which can be specifiged in [server config](Server-List---Server-Config#server_config)
  * floor plan images
  * localization model file
  * preset files

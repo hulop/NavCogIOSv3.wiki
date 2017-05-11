@@ -1,6 +1,6 @@
 # Prepare data for localization
 ## Pre-requisite
-* LocationService server (see [here](Set-up-servers.md))
+* LocationService server (see [here](Set-up-servers))
 
 ## Steps
 1. prepare indoor floor plan
@@ -50,7 +50,7 @@
 * Once you specify **UUID**, **Major**, and **Minor** for a beacon, it will create next beacon with same **UUID**, **Major** and (**Minor**+1) until the page is reloaded.
 
 ## 4. Do fingerprinting
-* [Work with fingerprint tools](Work-with-fingerprit-tools.md)
+* [Work with fingerprint tools](Work-with-fingerprit-tools)
 
 ## 5. Compose model file for NavCog3
 * open `http://<location-service-host>/LocationService/data_composer.html`
@@ -61,8 +61,8 @@
 ### About map matching images
 If you want to get more accurate localization, please consider to provide images for map matching.
 
-* **You can get a simple map matching images based on your path network by specifying path network geojson file for the data composer** (see [prepare data for routing](Prepare-data-for-routing.md))
-* The format of the map matching image is described [here](2d-map-data-format.md#image_format)
+* **You can get a simple map matching images based on your path network by specifying path network geojson file for the data composer** (see [prepare data for routing](Prepare-data-for-routing))
+* The format of the map matching image is described [here](2d-map-data-format#image_format)
 * You can edit the composed data at `http://<location-service-host>/LocationService/2dMapData/` 
 
 ## 6. Training the model file
@@ -91,5 +91,5 @@ stdev(2017,6) = 3.00939
 ```
 
 ## 7. Upload localization model
-* upload model file (see [here](MapService-help.md))
-* specify model file in server config file (see [here](Server-List---Server-Config.md))
+* upload model file (see [here](MapService-help))
+* specify model file in server config file (see [here](Server-List---Server-Config))

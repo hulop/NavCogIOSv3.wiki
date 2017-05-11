@@ -1,10 +1,10 @@
 # Work with Fingerprint Tools
 
 ## Pre-requisite for NavCogFP
-* MapService server (see [here](MapService-help.md))
+* MapService server (see [here](MapService-help))
  * only indoor floor plans
 * LocationService server (see [here](https://github.com/hulop/BLELocalization))
-* Configure NavCog3 (see [here](Configure-NavCog3.md))
+* Configure NavCog3 (see [here](Configure-NavCog3))
  * server config should have finger print server host and beacon UUID
 
 ## Fingerprint tools

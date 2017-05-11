@@ -12,9 +12,9 @@
  * Web editor for path network, POI, and non-visual landmarks
  * Web-base map (for NavCog3 map display)
  * Path routing
- * see [help](MapService-help.md) more details
+ * see [help](MapService-help) more details
  
-3. [prepare data for localization](Prepare-data-for-localization.md)
-4. [prepare data for routing](Prepare-data-for-routing.md)
-5. [configure map service server](MapService-help.md)
-6. [configure NavCog3](Configure-NavCog3.md)
+3. [prepare data for localization](Prepare-data-for-localization)
+4. [prepare data for routing](Prepare-data-for-routing)
+5. [configure map service server](MapService-help)
+6. [configure NavCog3](Configure-NavCog3)
