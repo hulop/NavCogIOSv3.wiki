@@ -1,64 +1,74 @@
+<a name="sever_list"></a>
 # Server List URL
 
-1. if app has "serverlist.txt", it access to the url in the file
- * file should have only one line url text
-2. if app has "serverlist.json", use it for server list
-3. otherwise, access to https://hulop.github.io/serverlist.json
-
-
-## Content of Server List
-
 ```
 {
-  servers: [
-    {
-      server_id: "id for this server",
-      available: <boolean>, // if false, item will be grayed out and unable to be selected 
-      name: { // bold title of list
-        <lang-2character-code>: <string>, ...
-      },
-      description: { // small subtitle under the title
-        <lang-2character-code>: <string>, ...
-      },
-      hostname: "server host name",
-      config_file_name: "full name of filename" // (optional)
-    }, ...
-  ]
+  servers: [{<server-1>}, {<server-2>}, ...]
 }
 ```
 
+## Server object properties
+|Item|Type|Optional|Description|
+|---|---|---|---|
+|`server_id`|String|No|id for this server|
+|`available`|Boolean|Yes|item cannot be selected if false (default = true)|
+|`name`|{I18nStrings}|No|this name is shown as the title of the list item|
+|`description`| {I18nStrings} |No|this description is shown as the subtitle of the list item|
+|`hostname`|String|No|server host name|
+|`config_file_name`|String|Yes|the file name of the server config file in `/config/` directory (default = server_config.json)|
+
+## I18nStrings object properties
+```
+{key:value, key:value, ...}
+```
+**`key`**: 2 characters language code ([ISO639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes))  
+**`value`**: String value for the corresponding language
+
+## Example
+
+[https://hulop.github.io/serverlist.json](https://hulop.github.io/serverlist.json)
+
+---
+<a name="sever_config"></a>
 # Server Config
-
-`<selected_server>` is a json object of the selected server in the server list
-
-1. if `<selected_server>` has `config_file_name` key access to `https://<hostname>/config/<config_file_name>`
-2. otherwise access to `https://<hostname>/config/server_config.json`
-
-## Content of Server Config
-
 ```
-{
-  conv_server: "host name of conversation server",
-  conv_api_key: "api key for conversation",
-  ask_enquete: <boolean>, // if true, ask users to submit feedback
-  preset_for_blind: {
-    src: "path from the route",
-    size: <number> // size of the file in bytes
-  },
-  preset_for_wheelchair: {
-    src: "path from the route",
-    size: <number> // size of the file in bytes
-  },
-  preset_for_sighted: {
-    src: "path from the route",
-    size: <number> // size of the file in bytes
-  },
-  map_files: [
-  {
-    src: "path from the route",
-    size: <number> // size of the file in bytes
-  }
-  ],
-  finger_printing_server_host: "<host name>"
-}
+{ServerConfig}
 ```
+
+
+## ServerConfig object properties
+### Conversation
+NavCog shows a dialog (microphone) button on the map to enable user to talk with the agent if all the following keys are specified and the server is available.
+
+|Item|Type|Optional|Description|
+|---|---|---|---|
+|`conv_server`|String|Yes|hostname of the conversation server|
+|`conv_api_key`|String|Yes|api key for the conversation server|
+
+### Presets
+Presets files override user defaults. Specify plist file contains a dictionary.
+
+|Item|Type|Optional|Description|
+|---|---|---|---|
+|`preset_for_blind`|{FileObject}|Yes|preset file for blind user mode|
+|`preset_for_wheelchair`|{FileObject}|Yes|preset file for wheelchair user mode|
+|`preset_for_sighted`|{FileObject}|Yes|preset file for general pedestrian mode|
+|`map_files`|Array&lt;{FileObject}&gt;|Yes|an array of localization model files|
+
+### FileObject properties
+
+|Item|Type|Description|
+|---|---|---|
+|`src`|String|path from the route|
+|`size`|Integer|size of the file in bytes|
+
+### Others
+
+|Item|Type|Optional|Description|
+|---|---|---|---|
+|`finger_printing_server_host`|String|Yes|the host name of the finger printing server|
+|`finger_printing_beacon_uuid`|String|Yes|UUID string of beacons to be scanned|
+|`ask_enquete`|Boolean|Yes|prompt feedback view when navigation is completed(default = false)|
+
+## Example
+[http://hulop-mapservice.au-syd.mybluemix.net/config/server_config.json](http://hulop-mapservice.au-syd.mybluemix.net/config/server_config.json)
