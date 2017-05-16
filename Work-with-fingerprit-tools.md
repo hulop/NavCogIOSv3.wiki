@@ -9,7 +9,7 @@
 
 ## Fingerprint tools
 
-1. [NavCogFP](https://github.com/hulop/NavCogIOSv3/)  
+1. [NavCogFingerPrint](https://github.com/hulop/NavCogIOSv3/)  
  * Integrated fingerprinting tool
  * You can use (X,Y) coordinates from an anchor point
  * You can also specify your location on map
