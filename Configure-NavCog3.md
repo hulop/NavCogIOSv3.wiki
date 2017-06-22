@@ -1,4 +1,4 @@
-# Configure NavCog3
+# Configure NavCog3 / NavCogFingerPrint
 
 ## Server List
 

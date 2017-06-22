@@ -42,12 +42,16 @@
 * beacons can be hidden if covering material makes lower signal loss (e.g. wood, ceiling panel)
 
 ## 3. Plot beacon location
+* [Work with fingerprint tools](Work-with-fingerprit-tools)
+
+<!--
 * open `http://<location-service-host>/LocationService/floorplans.html`
 * click **map** of the floorplan where you deployed beacons
 * select **Beacon** of Beacons tools under **Floor Plan** section and click on the map to add beacon
 
 ### Tips for plot
 * Once you specify **UUID**, **Major**, and **Minor** for a beacon, it will create next beacon with same **UUID**, **Major** and (**Minor**+1) until the page is reloaded.
+-->
 
 ## 4. Do fingerprinting
 * [Work with fingerprint tools](Work-with-fingerprit-tools)

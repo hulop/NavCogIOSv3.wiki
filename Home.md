@@ -1,17 +1,14 @@
 # Setting up NavCog3
 
-1. set up [BLELocalization](https://github.com/hulop/BLELocalization)  
- * This server provides the followings functions
- * Floorplan images and beacon locations management
- * Fingerprinting data management
- * Composing a data for NavCog3
+1. set up [LocationService](https://github.com/hulop/BLELocalization) server which manages
+ * Floorplan images and beacon locations
+ * Fingerprinting data
  * (server side localization but not for NavCog3)
 
-2. set up [MapService](https://github.com/hulop/MapService)  
- * This server provides the following services
- * Web editor for path network, POI, and non-visual landmarks
+2. set up [MapService](https://github.com/hulop/MapService) server which manages 
+ * path network, POI, and non-visual landmarks
  * Web-base map (for NavCog3 map display)
- * Path routing
+ * path planning
  * see [help](MapService-help) more details
  
 3. [prepare data for localization](Prepare-data-for-localization)
