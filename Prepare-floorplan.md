@@ -1,0 +1,24 @@
+## Pre-requisite
+* LocationService server (see [here](Set-up-servers))
+
+## Steps
+
+* open `http://<location-service-host>/LocationService/floorplans.html`
+* add a floorplan
+
+|Item|Type|Description|
+|---|---|---|
+|Name|string|any text|
+|Comment|string|any text|
+|File|file|it will be used for display on mobile app so make it smaller than about 2000x2000 pixels in png/jpeg format|
+|Group Name|string|use same name for floor plans of same building (this will be used for display)|
+|Floor|integer|0 = 1st floor, 1 = 2nd floor, -1 = 1st basement floor|
+|Origin X/Y|double|pixel coordinates from bottom left corner of an anchor which is used for display on global map. |
+|PPM X/Y|double|pixel per meter value.|
+
+### Tips for editing Origin and PPM
+ * one a floor plan image is uploaded, you can edit origin and ppm interactive.
+ * click **map** of the floorplan
+ * click **Origin X** or **Origin Y** input box and then click on the map to specify the coordinates
+ * click **PPM X** or **PPM Y** input box and then click twice on the map where you know the actual distance in meters. You will prompt to input distance in meter and PPM will be set based on the points where you specified and the distance
+

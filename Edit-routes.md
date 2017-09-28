@@ -1,4 +1,3 @@
-# Prepare data for routing
 ## Pre-requisite
 * MapService server (see [here](Set-up-servers))
 
