@@ -126,7 +126,7 @@ NavCog POI is defined as an extension of SPN facility. The following table shows
 |item|description|
 |---|---|
 |Purpose|Inform users the information about elevator call buttons at the elevator hall|
-|`minor_category`|`_button_right_|_button_left_|_button_middle_|` `_button_right_braille_|_button_left_braille_|_button_middle_braille_`, `[_flag_plural_]`, `[_flag_lower_]`|
+|`minor_category`|`_button_right_｜_button_left_｜_button_middle_` `_button_right_braille_｜_button_left_braille_|_button_middle_braille_`, `[_flag_plural_]`, `[_flag_lower_]`|
 |Required|`<minor_category>`|
 |Optional|`<height>`, `<heading>`, `<angle>`|
 |Not used|`<name>`, `<long_description>`|
@@ -140,7 +140,7 @@ NavCog POI is defined as an extension of SPN facility. The following table shows
 |item|description|
 |---|---|
 |Purpose|Inform users the information about elevator control buttons in the elevator|
-|`minor_category`|`[_button_right_|_button_right_braille_]`, `[_button_left_|_button_left_braille_]`|
+|`minor_category`|`[_button_right_｜_button_right_braille_]`, `[_button_left_｜_button_left_braille_]`|
 |Required|`<minor_category>`|
 |Optional|`<height>`, `<heading>`, `<angle>`|
 |Not used|`<name>`, `<long_description>`|
