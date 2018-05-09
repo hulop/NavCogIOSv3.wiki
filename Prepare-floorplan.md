@@ -1,3 +1,6 @@
+## Description
+First of all, you need to prepare indoor floorplan images where you want to support navigation. The floorplan images will be shown on maps based on localization result. Floorplan images should be drawn as much accurate as possible to represents real-world buildings. 
+
 ## Pre-requisite
 * LocationService server (see [here](Set-up-servers))
 
