@@ -1,3 +1,7 @@
+## Description
+NavCog app will navigate users along with pre-defined routes in the environment. Here you need to draw possible routes and surrounding point of interests (POIs) on indoor floor plans. 
+
+
 ## Pre-requisite
 * MapService server (see [here](Set-up-servers))
 
