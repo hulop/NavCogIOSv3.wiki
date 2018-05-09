@@ -1,3 +1,11 @@
+## Description
+**Fingerprinting** is the process to make a map of signal strength of iBeacons in the environment. This process is essential for the better accuracy of localization. 
+
+To make localization model, the system needs sets of signal strength of iBeacons and the location where the signal is collected. The system will learn about signal strength patterns in the environment to estimate location from an observed signals.
+
+The following description is for the manual fingerprinting process. 
+
+
 ## With NavCogFP app
 [https://github.com/hulop/NavCogIOSv3/](https://github.com/hulop/NavCogIOSv3/)  
 
