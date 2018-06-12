@@ -16,6 +16,7 @@
 |`description`| {I18nStrings} |No|this description is shown as the subtitle of the list item|
 |`hostname`|String|No|server host name|
 |`config_file_name`|String|Yes|the file name of the server config file in `/config/` directory (default = server_config.json)|
+|`selected`|Boolean|Yes|Specify the default server with `true` (first appear)|
 
 ## I18nStrings object properties
 ```
@@ -69,6 +70,7 @@ Presets files override user defaults. Specify plist file contains a dictionary.
 |`finger_printing_server_host`|String|Yes|the host name of the finger printing server|
 |`finger_printing_beacon_uuid`|String|Yes|UUID string of beacons to be scanned|
 |`ask_enquete`|Boolean|Yes|prompt feedback view when navigation is completed(default = false)|
+|`default_mode`|String|Yes|Specify the default user mode by `user_blind` or `user_wheelchair` or `user_general`|
 
 ## Example
 [http://hulop-mapservice.au-syd.mybluemix.net/config/server_config.json](http://hulop-mapservice.au-syd.mybluemix.net/config/server_config.json)
