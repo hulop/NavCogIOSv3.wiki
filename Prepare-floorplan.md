@@ -1,10 +1,19 @@
-## Description
+## Prepare Image
 First of all, you need to prepare indoor floorplan images where you want to support navigation. The floorplan images will be shown on maps based on localization result. Floorplan images should be drawn as much accurate as possible to represents real-world buildings. 
+
+- one image for a floor of a building
+- without deformation of rooms and corridor shapes (based on blueprint)
+- with known scale (pixels per meter)
+- with clear indication of walkable / non-walkable (non-supported) areas
+- with elevators, stairs, security gate, and other important building facilities. 
+- same size/scale/origin for floors of same building is convenient
+- simple (light) SVG image is recommended (needs width and height attributes specified)
+- PNG should be smaller than 2000x2000
 
 ## Pre-requisite
 * LocationService server (see [here](Set-up-servers))
 
-## Steps
+## Register Image
 
 * open `http://<location-service-host>/LocationService/floorplans.html`
 * add a floorplan
