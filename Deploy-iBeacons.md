@@ -7,19 +7,7 @@
 |:-:|---|---|
 |Battery|the most popular type, many products|usually it lasts 6-12 months, require replacement|
 |USB power|replacement is not required|need to prepare power taps|
-|Solar power|
-* **USB power**: you need to prepare power for each beacon but do not need to consider for replacement
-* **Solar power**: the best option if you can get enough lighting
-
-## Beacon signal interval
-
-## deployment tips
-* 7-10 meters interval may get better accuracy
-* -4db/-8db (little weaker) signal power is good for accuracy
-  * We have not well studied with higher power and longer interval
-* 2-3.5 meters high (higher gets lower accuracy
-* lower place can be affected by human bodies passing by
-* beacons can be hidden if covering material makes a lower signal loss (e.g. wood, ceiling panel)
+|Solar power|replacement is not required|need enough lighting, relatively bigger|
 
 ## UUID, major, minor
 * UUID should be same in your environment 
@@ -29,3 +17,18 @@
   * readable numbering is recommended
   * sequential minor number in a floor in a building is recommended
   * Ex.) major-minor: 1-101 : Building 1, 1st floor, number 1
+## Beacon signal interval and power
+
+* The specification of iBeacon defines the signal transmission interval as 100ms
+  * some iBeacon allows you to change transmission interval
+  * longer interval makes battery life longer
+  * longer interval makes signal less robust
+
+* -4db/-8db (little weaker) signal power is good for accuracy
+  * We have not well studied with higher power
+
+## Beacon placement 
+* 7-10 meters interval may get better accuracy
+* 2-3.5 meters high (higher gets lower accuracy
+* lower place can be affected by human bodies passing by
+* beacons can be hidden if covering material makes a lower signal loss (e.g. wood, ceiling panel)
