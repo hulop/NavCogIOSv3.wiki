@@ -1,3 +1,7 @@
+## Description
+NavCog app will navigate users along with pre-defined routes in the environment. Here you need to draw possible routes and surrounding point of interests (POIs) on indoor floor plans. 
+
+
 ## Pre-requisite
 * MapService server (see [here](Set-up-servers))
 
@@ -21,3 +25,7 @@ map/floormaps.json
 * add path network
 * add POI
 * add non-visual landmarks
+
+## 3. Check navigation commands with NavCogTool
+* NavCogTool is a utility tool for NavCog application. You can check navigation commands between a point to another point without moving in the actual environment. Of course, it just provides an example of a sequence of navigation commands when you walk perfectly on the planned route.
+* [NavCogTool Help](NavCogTool_Help)

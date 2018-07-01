@@ -1,3 +1,7 @@
+## Description
+The system requires location and ID (UUID, major, minor) of each iBeacon you deployed in the environment. You can register iBeacons on the Web system.
+
+
 ## With NavCogFP app
 * [https://github.com/hulop/NavCogIOSv3/](https://github.com/hulop/NavCogIOSv3/)  
 

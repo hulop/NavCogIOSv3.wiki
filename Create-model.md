@@ -1,3 +1,6 @@
+## Description
+The model for localization will be created with the registered iBeacons and the fingerprinting data. Then the model will be trained by a machine learning tool. This file will be downloaded by NavCog app.
+
 ## Pre-requisite
 * LocationService server (see [here](Set-up-servers))
 
