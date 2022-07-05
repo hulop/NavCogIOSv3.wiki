@@ -14,7 +14,7 @@ The following description is for the manual fingerprinting process.
  * only indoor floor plans
 * LocationService server (see [here](https://github.com/hulop/BLELocalization))
 * Configure NavCogFP (see [here](Configure-NavCog3))
- * server config should have `finger_printing_server_host` and `finger_printing_beacon_uuid 
+ * server config should have `finger_printing_server_host` (host name of LocationService) and `finger_printing_beacon_uuid` 
 
 
 ### Usage
